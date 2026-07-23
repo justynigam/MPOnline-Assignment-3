@@ -1,6 +1,6 @@
 # Salary Prediction using Polynomial Regression
 
-**Author:** [Your Name Here]
+**Author:** Nigam Prasad Lenka
 
 ## Objective
 To develop a Polynomial Regression model to estimate the salary of employees based on their position level, addressing the non-linear relationship between position level and salary[cite: 1].
